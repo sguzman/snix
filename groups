@@ -3,8 +3,6 @@
 337d74f50325a2fe5e66e5f8534bbfba1c797bc4	autosubmit
 5dcecb0aa1fd9af13db9cde34cbe6992b6c8233b	Service Users
 f8a07bdc4ca373567ee51399a7577737372cdb4d	Administrators
-5dcecb0aa1fd9af13db9cde34cbe6992b6c8233b	Service Users
-b99421fb944006c2aaa4f33bafc0aae280e18905	Snix developers
-global:Anonymous-Users				Anonymous Users
-global:Change-Owner				Change Owner
-global:Registered-Users				Registered Users
+global:Anonymous-Users                  	Anonymous Users
+global:Change-Owner                     	Change Owner
+global:Registered-Users                 	Registered Users
